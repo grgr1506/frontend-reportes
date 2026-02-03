@@ -1,0 +1,46 @@
+:root {
+  --gli-blue: #003366; /* Azul Corporativo Oscuro */
+  --gli-red: #D32F2F;  /* Rojo Institucional */
+  --gli-gray: #F5F5F5; /* Fondo Suave */
+  --text-dark: #333333;
+}
+
+body {
+  background-color: var(--gli-gray);
+  font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  color: var(--text-dark);
+}
+
+.bg-gli-primary { background-color: var(--gli-blue) !important; color: white; }
+.bg-gli-accent { background-color: var(--gli-red) !important; color: white; }
+
+.btn-gli-primary {
+  background-color: var(--gli-blue);
+  color: white;
+  border: none;
+  transition: all 0.3s ease;
+}
+.btn-gli-primary:hover { background-color: #002244; color: white; transform: translateY(-1px); }
+
+.btn-gli-outline {
+  border: 2px solid var(--gli-blue);
+  color: var(--gli-blue);
+  background: transparent;
+  transition: all 0.3s ease;
+}
+.btn-gli-outline:hover { background-color: var(--gli-blue); color: white; }
+
+.btn-gli-success {
+  background-color: #2E7D32; /* Verde Excel */
+  color: white;
+  border: none;
+}
+.btn-gli-success:hover { background-color: #1B5E20; color: white; }
+
+.card-custom {
+  border: none;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+  transition: transform 0.2s;
+}
+.card-custom:hover { transform: translateY(-2px); box-shadow: 0 10px 15px rgba(0,0,0,0.1); }
